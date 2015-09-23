@@ -13,6 +13,55 @@
 $ ruby -v
 > ruby 1.9.2～
 ```
+> 上記のインストールは古い情報である...
+
+### インストーラーを利用する
+RubyInstallerのダウンロードページからダウンロードして実行するだけ  
+- <a href="http://rubyinstaller.org/" target="_blank" >Rubyinstaller</a>
+
+## Mac OSX/Linux
+### rbenv
+
+```bash
+$ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+$ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+```
+
+### rvm
+<a href="https://rvm.io/rvm/install" target="_blank">rvm.io</a>
+
+### パッケージ管理システム
+#### yum
+
+```bash
+$ sudo yum install ruby
+```
+
+#### apt
+
+```bash
+$ sudo apt-get install ruby
+```
+
+#### homebrew
+
+```bash
+$ brew install ruby
+```
+
+### ソースコードからビルド
+1. ミラーサイトからソースコードをダウンロードする  
+  <a href="https://cache.ruby-lang.org/pub/ruby/" target="_blank">ruby CDN</a>
+2. 解凍
+3. インストール
+
+```bash
+$ ./configure
+$ make
+$ sudo make install
+```
 
 ## 拡張ライブラリ
 - zlib.dll・・・・・・gemを使用するのに必要
