@@ -4,8 +4,8 @@ Welcome to the study-wiki wiki!
 
 ## Ruby
 #### Ruby基礎
-- インストール
-- 基本構文
+- [インストール](https://github.com/tatsu07/study-wiki/wiki/Ruby_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+- [基本構文](https://github.com/tatsu07/study-wiki/wiki/Ruby_%E5%9F%BA%E7%A4%8E)
 - リテラル
 - 変数と定数
 - 演算子
